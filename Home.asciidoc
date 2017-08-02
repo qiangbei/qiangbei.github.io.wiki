@@ -1,0 +1,20 @@
+
+dpdk info 
+
+高性能网关设备及服务实践 -- 腾讯使用dpdk
+http://chuansong.me/n/954787
+
+
+系列文章 dpdk
+http://www.cnblogs.com/kb342/default.html?page=4
+
+uio
+http://www.cnblogs.com/kb342/p/5168197.html
+
+kni 将报文从dpdk送到内核，转换成内核的形式 --- 共享队列 。
+当自己实现的协议栈的话，只需要共享队列，送上去 -- 如控制报文上送
+http://www.cnblogs.com/kb342/p/6033139.html
+
+dpdk收发报文解释，不错
+http://www.cnblogs.com/kb342/p/7116354.html
+
